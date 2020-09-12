@@ -2,8 +2,8 @@
 
 Simple docker image based on php:7.3-fpm.
 
-Including packages:
-- bahs
+Included packages:
+- bash
 - mariadb-client
 - rsync
 - wget
